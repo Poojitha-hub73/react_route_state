@@ -1,0 +1,41 @@
+/* Navbar Container */
+#nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0f172a;
+    padding: 15px 40px;
+    color: white;
+}
+
+/* Logo */
+#nav h1{
+    margin: 0;
+    font-size: 26px;
+    letter-spacing: 1px;
+}
+
+/* Links Container */
+#nav_links{
+    display: flex;
+    gap: 30px;
+}
+
+/* Links */
+#nav_links a{
+    text-decoration: none;
+}
+
+#nav_links span{
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+#nav_links span:hover{
+    color: #38bdf8;
+    transform: scale(1.1);
+}
+
